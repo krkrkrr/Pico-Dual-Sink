@@ -1,0 +1,4 @@
+# Build outputs
+target/
+dist/
+proofs/.build/

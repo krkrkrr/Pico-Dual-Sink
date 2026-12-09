@@ -1,0 +1,11 @@
+[package]
+name = "protocol"
+description = "CDC#1 line command parser and JSON Lines writer (no_std, no alloc)."
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"

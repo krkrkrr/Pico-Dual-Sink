@@ -1,0 +1,16 @@
+name = "AudioCoreProofs"
+defaultTargets = ["AudioCore", "Proofs"]
+
+[[require]]
+name = "aeneas"
+git = "https://github.com/AeneasVerif/aeneas.git"
+rev = "0a8562fa5bf989a4ecfd7d89af51f6b70509142b"
+subDir = "backends/lean"
+
+# Lean code extracted by Aeneas (do not edit by hand)
+[[lean_lib]]
+name = "AudioCore"
+
+# Hand-written specifications and proofs
+[[lean_lib]]
+name = "Proofs"

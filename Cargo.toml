@@ -1,0 +1,13 @@
+[workspace]
+resolver = "3"
+members = ["crates/audio-core", "crates/protocol"]
+# The firmware is a separate workspace (thumbv6m-none-eabi only).
+exclude = ["crates/firmware"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT"
+version = "0.1.0"
+
+[profile.release]
+debug = true

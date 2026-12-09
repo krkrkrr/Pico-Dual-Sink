@@ -1,0 +1,11 @@
+[package]
+name = "audio-core"
+description = "Audio data path core: pure, no_std, no unsafe. Extracted to Lean with Charon/Aeneas."
+edition.workspace = true
+license.workspace = true
+version.workspace = true
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"
